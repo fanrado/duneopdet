@@ -7,6 +7,7 @@ xarapuca_ar:
   QuantumEfficiency: 0.030 # 3% X-ARAPUCA efficiency
   DarkNoiseRate:     10.0 # Hz
   CrossTalk:         0.20
+  BinomialQE:        true  # false = legacy: Poisson(QE*n) on top of PDFastSim's Poisson (PE variance too large)
 }
 
 xarapuca_ar_refl:                             @local::xarapuca_ar
